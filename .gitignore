@@ -1,0 +1,8 @@
+build/
+battleship
+run_tests
+*.log
+pvp_board.txt
+full_project.txt
+.vscode/
+.idea/
